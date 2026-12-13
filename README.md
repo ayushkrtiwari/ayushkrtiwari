@@ -28,7 +28,7 @@
 Computer Science & Engineering undergrad at **[IIIT Bhagalpur](https://www.iiitbh.ac.in/) (2023–2027)** focused on building **production-grade distributed backends, sub-100ns C++17 systems, and isolated cloud infrastructure**. I approach engineering from first principles—eliminating bottlenecks through lock-free concurrency, cache-aligned memory layouts, write-behind caching, idempotent state machines, and automated IaC.
 
 - **Distributed Systems & High-Throughput Backends:** Multi-process NestJS/Node.js architectures, Kafka event pipelines, Redis Pub/Sub & distributed locks (`SET NX EX`), BullMQ delayed-job state machines, and Kubernetes HPA autoscaling
-- **Low-Latency Systems, Quantitative C++:** Cache-line aligned lock-free SPSC ring buffers (`acquire/release` atomics), custom `std::pmr` arena/slab allocators, intrusive data structures, Win32 I/O Completion Ports, multithreaded stochastic Monte Carlo engines
+- **Low-Latency Systems, Quantitative C++:** Cache-line aligned lock-free SPSC ring buffers(`acquire/release` atomics), custom `std::pmr` arena/slab allocators, intrusive data structures, Win32 I/O Completion Ports, stochastic Monte Carlo engines
 - **Cloud Native, Security & DevOps:** Ephemeral AWS EC2 sandbox orchestration, serverless Lambda portability, HashiCorp Packer golden AMIs, OpenTelemetry distributed tracing, and full-stack RBAC/OAuth hardening
 
 ---
