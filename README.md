@@ -129,5 +129,5 @@ Computer Science & Engineering undergrad at **IIIT Bhagalpur (2023–2027)** foc
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ayushkrtiwari&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushkrtiwari&bg_color=0F172A&color=38BDF8&line=38BDF8&point=E2E8F0&area=true&hide_border=true" width="100%" />
 </div>
