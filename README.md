@@ -35,7 +35,7 @@ Computer Science & Engineering undergrad at **[IIIT Bhagalpur](https://www.iiitb
 
 ### Deep-Dive Engineering Projects
 
-#### 1. [CodeDuel](https://cpduel.dev) ([GitHub](https://github.com/ayushkrtiwari/code-duel)) — Distributed Real-Time 1v1 Coding & Tournament Platform
+#### 1. [cpduel.dev](https://cpduel.dev) — Distributed Real-Time 1v1 Coding & Tournament Platform
 `TypeScript` · `NestJS` · `Next.js 16` · `React 19` · `PostgreSQL (Prisma)` · `Redis` · `Kafka` · `BullMQ` · `Socket.IO` · `Kubernetes` · `OpenTelemetry` · `Prometheus` · `Sentry` · `Docker` · `pnpm Monorepo`
 
 *Collaborated with 8-member engineering team to architect and ship **[cpduel.dev](https://cpduel.dev)**, a horizontally scalable real-time competitive programming arena and multi-round elimination tournament engine.*
@@ -49,7 +49,7 @@ Computer Science & Engineering undergrad at **[IIIT Bhagalpur](https://www.iiitb
 
 ---
 
-#### 2. [CodeIntrusion](https://ctf.hackelite.app) ([GitHub](https://github.com/ayushkrtiwari/Code-Intrusion-Backend)) — Cloud-Native CTF & Ephemeral Sandbox Platform
+#### 2. [ctf.hackelite.app](https://ctf.hackelite.app) — Cloud-Native CTF & Ephemeral Sandbox Platform
 `Node.js` · `Express 5` · `PostgreSQL (Sequelize)` · `AWS (EC2, Lambda, API Gateway, CloudFormation, SAM, S3)` · `HashiCorp Packer` · `GitHub Actions` · `JWT`
 
 *Architected and live-hosted **[ctf.hackelite.app](https://ctf.hackelite.app)** for 48 consecutive hours supporting 500+ participants (including international competitors) without control-plane throttling or orphaned VMs.*
