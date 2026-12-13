@@ -124,7 +124,7 @@ Computer Science & Engineering undergrad at **IIIT Bhagalpur (2023–2027)** foc
 ### GitHub Activity & Language Footprint
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushkrtiwari&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushkrtiwari&show_icons=true&count_private=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushkrtiwari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" />
 </div>
 
