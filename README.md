@@ -26,10 +26,10 @@ Computer Science & Engineering undergrad at **IIIT Bhagalpur (2023–2027)** foc
 
 ### Deep-Dive Engineering Projects
 
-#### 1. [CodeDuel](https://cpduel.dev) — Distributed Real-Time 1v1 Coding & Tournament Platform
+#### 1. [cpduel.dev](https://cpduel.dev) — Distributed Real-Time 1v1 Coding & Tournament Platform
 `TypeScript` · `NestJS` · `Next.js 16` · `React 19` · `PostgreSQL (Prisma)` · `Redis` · `Kafka` · `BullMQ` · `Socket.IO` · `Kubernetes` · `OpenTelemetry` · `Prometheus` · `Sentry` · `Docker` · `pnpm Monorepo`
 
-*Led an 8-member engineering team to architect and ship a horizontally scalable real-time competitive programming arena and multi-round elimination tournament engine.*
+*Collaborated with 8-member engineering team to architect and ship a horizontally scalable real-time competitive programming arena and multi-round elimination tournament engine.*
 
 - **Microservice & Process Decoupling:** Split the real-time NestJS API/WebSocket gateway, BullMQ code-execution workers (`concurrency: 5`), and standalone Kafka matchmaking consumer into independent processes, isolating CPU-bound evaluation from low-latency socket I/O and sustaining **p50 < 500 ms latency**, **p95 < 800 ms latency** and **< 1% error rate** under **1000 concurrent virtual users** in `k6` and `artillery` load tests.
 - **Horizontal WebSocket Scaling:** Eliminated single-node sticky-session bottlenecks across Socket.IO replicas using `@socket.io/redis-adapter` with dedicated pub/sub clients, cross-node `fetchSockets()` presence verification, and a Redis `match-events` channel bridging async worker completions back to connected clients.
@@ -40,7 +40,7 @@ Computer Science & Engineering undergrad at **IIIT Bhagalpur (2023–2027)** foc
 
 ---
 
-#### 2. [CodeIntrusion](https://ctf.hackelite.app) — Cloud-Native CTF & Ephemeral Sandbox Platform
+#### 2. [ctf.hackelite.app](https://ctf.hackelite.app) — Cloud-Native CTF & Ephemeral Sandbox Platform
 `Node.js` · `Express 5` · `PostgreSQL (Sequelize)` · `AWS (EC2, Lambda, API Gateway, CloudFormation, SAM, S3)` · `HashiCorp Packer` · `GitHub Actions` · `JWT`
 
 *Architected and live-hosted an isolated cloud CTF platform for 48 consecutive hours supporting 500+ participants (including international competitors) without control-plane throttling or orphaned VMs.*
@@ -124,7 +124,7 @@ Computer Science & Engineering undergrad at **IIIT Bhagalpur (2023–2027)** foc
 ### GitHub Activity & Language Footprint
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushkrtiwari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushkrtiwari&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushkrtiwari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" />
 </div>
 
