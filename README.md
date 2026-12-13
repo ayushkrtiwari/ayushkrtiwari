@@ -129,5 +129,5 @@ Computer Science & Engineering undergrad at **IIIT Bhagalpur (2023–2027)** foc
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushkrtiwari&bg_color=0F172A&color=38BDF8&line=38BDF8&point=E2E8F0&area=true&hide_border=true" width="100%" />
+  <img src="https://raw.githubusercontent.com/ayushkrtiwari/ayushkrtiwari/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
